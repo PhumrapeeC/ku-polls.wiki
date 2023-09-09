@@ -16,7 +16,7 @@ Improve the navigation and page layout, add an end date to a poll, and add some 
 3. If a URL to an unpublished poll is entered, the visitor is redirected to the polls list page.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/PhumrapeeC/projects/1).
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/PhumrapeeC/projects/1/views/4?filterQuery=iteration%3AIteration2).
 
 ## Retrospective Summary
 ### What went right?
