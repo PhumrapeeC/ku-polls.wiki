@@ -15,7 +15,7 @@ The polls app has visitor authentication and allow each visitor only 1 vote per 
 2. Logged-in users can vote, but allowed only 1 vote per poll. User can change his/her vote on a poll.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 3]().
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/PhumrapeeC/projects/1/views/7).
 
 ## Retrospective Summary
 ### What went right?
