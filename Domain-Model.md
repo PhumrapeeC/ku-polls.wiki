@@ -1,6 +1,5 @@
 ## KU Polls Domain Model
-
-
+![KU Polls Domain Model](https://github.com/PhumrapeeC/ku-polls/assets/96933716/d16cb930-e0bf-460a-af9d-91a8ff336c3c)
 ## Components
 *    **User** : a user in the system.
 *    **Question** : Represents a poll question.
