@@ -1,27 +1,29 @@
-## Goal
-Improve the navigation and page layout, add an end date to a poll, and add some useful methods so that views can query a poll using methods rather than directly testing attributes.
+# Objective
+Enhance navigation and page layout, introduce end dates for polls, and implement helpful methods for querying poll views rather than directly accessing attributes.
 
 ## Features
-1. A poll has an end date. There will be no voting after the end date.
-2. Question has methods for `is_published` and `can_vote` with unit tests.
-3. Navigation: From any page, the visitor can return to the polls list screen or view the results without voting.
-4. Navigation: The polls index allows visitors to navigate directly to the poll results page.
-5. If visitors enters the URL of an unpublished poll, they will be redirected to the polls list page.
-6. Keep sensitive configuration data separate from code.
-7. Improve the formatting of the poll detail and poll results pages. Sort things into columns.
+1. Polls now have an end date, preventing voting after this date.
+2. Questions come with methods like `is_published` and `can_vote`, complete with unit tests.
+3. Improved navigation: Visitors can easily return to the polls list or view results from any page.
+4. Enhanced navigation: Direct access to poll results from the polls index page.
+5. If a visitor attempts to access an unpublished poll's URL, they will be redirected to the polls list page.
+6. Encourage separation of sensitive configuration data from code.
+7. Revamped formatting for poll detail and results pages, organized into columns.
 
-## Milestone
-1. A poll's end date is enforced.
-2. From any page, the user can easily return to the polls list. It is not necessary to use the browser's "Back" button.
-3. If a URL to an unpublished poll is entered, the visitor is redirected to the polls list page.
+## Milestones
+1. Enforcement of poll end dates.
+2. Simplified user navigation to return to the polls list from any page, eliminating the need for the browser's "Back" button.
+3. Automatic redirection to the polls list page when attempting to access an unpublished poll's URL.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/PhumrapeeC/projects/1/views/4?filterQuery=iteration%3AIteration2).
+All tasks have been documented on the [Project Board for Iteration 2](https://github.com/users/PhumrapeeC/projects/1/views/4?filterQuery=iteration%3AIteration2).
 
 ## Retrospective Summary
-### What went right?
-The polls app can run the server normally and has some additional features to improve the visitor experience. 
-### What went wrong?
-During the work, I took longer than expected to implement some features because I had to relearn about django stuff.
-### What have I learned?
-I've learned more about UI (HTML & CSS) and how to deal with errors.
+### What Worked Well
+The polls app now runs smoothly, offering additional features to enhance the visitor experience.
+
+### Challenges Faced
+During development, I encountered delays while implementing certain features, as I needed to reacquaint myself with Django-related concepts.
+
+### Key Takeaways
+This experience provided valuable insights into UI design (HTML & CSS) and error handling.
