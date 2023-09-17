@@ -1,26 +1,28 @@
-## Goal
-The polls app has visitor authentication and allow each visitor only 1 vote per poll. Visitors can log in/log out and only an authenticated (logged in) user can submit a vote.
+# Objective
+Enhance the polls app with visitor authentication, allowing each visitor only one vote per poll. Visitors can log in and log out, and only authenticated (logged-in) users can submit a vote.
 
 ## Features
-1. To vote, the visitor must first authenticate (log in).
-2. Unauthenticated visitors cannot vote, and poll detail page has a link to login page.
-3. Anyone can view the list of polls and poll results (same as before)
-4. Each visitor has only one vote per poll question.
-5. The visitor can change his/her vote on a poll during the voting period, and his/her new vote replaces old vote.
-6. If a user selects a poll he already voted for, the list of choices shows which choice he/she previously selected.
-7. Add a link to “Login” or “Logout” to the polls index page.
+1. Voting requires visitor authentication through logging in.
+2. Unauthenticated visitors cannot vote, and the poll detail page includes a link to the login page.
+3. Viewing the list of polls and poll results remains accessible to anyone, as before.
+4. Each visitor is limited to one vote per poll question.
+5. Visitors can change their vote on a poll during the voting period, with the new vote replacing the old one.
+6. When a user selects a poll they've already voted on, the list of choices indicates their previous selection.
+7. "Login" and "Logout" links are added to the polls index page.
 
-## Milestone
-1. Users can login and logout.
-2. Logged-in users can vote, but allowed only 1 vote per poll. User can change his/her vote on a poll.
+## Milestones
+1. Implementation of user login and logout functionality.
+2. Authenticated users can vote, with a limit of one vote per poll. Users can also change their vote on a poll.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/PhumrapeeC/projects/1/views/7?filterQuery=iteration%3AIteration3).
+All tasks have been documented on the [Project Board for Iteration 3](https://github.com/users/PhumrapeeC/projects/1/views/7?filterQuery=iteration%3AIteration3).
 
 ## Retrospective Summary
-### What went right?
-The polls app can run the server normally and has some extra features to improve the visitor experience, such as the ability for visitors to login/logout and create their own account (signup).
-### What went wrong?
-During the work, I took longer than expected to implement some features because I had to relearn about django stuff.
-### What have I learned?
-I've learned more about UI (HTML & CSS) and how to deal with errors.
+### What Worked Well
+The polls app now runs smoothly and offers additional features, including visitor login/logout and the ability to create user accounts (signup).
+
+### Challenges Faced
+During development, I encountered delays while implementing certain features due to the need to refresh my understanding of Django concepts.
+
+### Key Takeaways
+This experience provided valuable insights into UI design (HTML & CSS) and error handling.
