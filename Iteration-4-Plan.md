@@ -13,7 +13,7 @@ Develop an application with seamless installation and execution for users.
 2. Document installation instructions for visitors in the README.md file.
 
 ### Tasks
-All tasks have been documented on the [Project Board for Iteration 4](#link-to-your-project-board).
+All tasks have been documented on the [Project Board for Iteration 4](https://github.com/users/PhumrapeeC/projects/1/views/8).
 
 ### Retrospective Summary
 #### What Worked Well
